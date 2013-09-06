@@ -95,7 +95,7 @@ In the log should be something like:
 ### /[your project path]/visualee/index.html
 #######################################################
 ```
-Open the generated index.html in your browser and select one of the generated graphs.
+Open the generated index.html in your browser and select one of the generated graphs. Open the generated index.html in your browser and select one of the generated graphs. In the index.html is a quick help (click to open it) about using the GUI.
 
 **IMPORTANT**: Maybe ensure that the browser could open local files (e.g. for chrome „google-chrome %U –allow-file-access-from-files“).
 
