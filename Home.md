@@ -1,9 +1,9 @@
 Welcome to the visualee wiki.
-## What is visualee?
+### What is visualee?
 todo
 
-## How to include visualee in your mavenproject
+### How to include visualee in your mavenproject
 todo
 
-## How to use visualee
+### How to use visualee
 todo
