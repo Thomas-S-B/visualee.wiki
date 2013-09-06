@@ -17,7 +17,7 @@ Simply clone this project and build it.
 2. Using repository
 You can use a ready to use visualee-plugin. Add this to your pom:
 ```xml
-<pluginRepositories>
+      <pluginRepositories>
         <pluginRepository>
           <id>strullerbaumann-ftp</id>
           <name>Visualee Repository</name>
