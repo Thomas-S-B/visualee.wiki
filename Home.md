@@ -77,4 +77,18 @@ The graph-name is the name of the generated files.
 - graphJPAClasses 
 
 ### How to use visualee
-todo
+After including visualee in your pom, simply build your project. 
+In the log should be something like:
+```xml
+[visualee:visualize]
+#######################################################
+### VisualEE-Plugin
+### Analyzing sourcefolder: /[your project path]
+### Generating graphs
+### Done, visualization can be found in
+### /[your project path]/visualee/index.html
+#######################################################
+```
+Open the generated index.html in your browser and select one of the generated graphs.
+
+It is recommended to use the google chrome browser, due to it's javascript performance and HTML5-capabilities. It's only tested with chrome version 28.0.1500.71 and firefox version 22.
