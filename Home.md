@@ -1,1 +1,2 @@
-Welcome to the visualee wiki
+Welcome to the visualee wiki.
+
