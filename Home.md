@@ -10,6 +10,7 @@ Simply clone this project and build it.
 
 2. Using repository
 You can use a ready to use visualee-plugin. Add this to your pom:
+```xml
 <pluginRepositories>
         <pluginRepository>
           <id>strullerbaumann-ftp</id>
@@ -17,8 +18,9 @@ You can use a ready to use visualee-plugin. Add this to your pom:
           <url>http://www.struller-baumann.de/maven2</url>
         </pluginRepository>
       </pluginRepositories>
-
+```
 Example plugin-definition/configuration:
+```xml
       <plugin>
         <groupId>de.strullerbaumann</groupId>
         <artifactId>visualee</artifactId>
@@ -51,6 +53,7 @@ Example plugin-definition/configuration:
            </execution>
         </executions>
      </plugin>
+```
 The visualization will be generated in a project outputdirectory called "visualee".
 
 It's possible to configure the graphs individually. The attributes are:
