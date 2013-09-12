@@ -12,9 +12,11 @@ It addresses questions like:
 There are two ways:
 
 1. Own build
+
 Simply clone this project and build it.
 
 2. Using repository
+
 You can use a ready to use visualee-plugin. Add this to your pom:
 ```xml
       <pluginRepositories>
