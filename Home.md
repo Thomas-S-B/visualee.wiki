@@ -11,13 +11,9 @@ It addresses questions like:
 ### How to include visualee in your mavenproject
 There are two ways:
 
-1. Own build
+1. Own build - Simply clone this project and build it.
 
-Simply clone this project and build it.
-
-2. Using repository
-
-You can use a ready to use visualee-plugin. Add this to your pom:
+2. Using repository - You can use a ready to use visualee-plugin. Add this to your pom:
 ```xml
       <pluginRepositories>
         <pluginRepository>
