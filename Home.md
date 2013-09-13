@@ -87,9 +87,7 @@ The graph-name is the name of the generated files.
 - graphInjectInstanceProducesClasses 
 - graphResourcesClasses 
 - graphJPAClasses 
-and
-- default
-  It's possible to set a default-configuration
+- default => It's possible to set a default-configuration
 
 ### How to use visualee
 After including visualee in your pom, simply build your project. 
