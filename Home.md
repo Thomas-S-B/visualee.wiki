@@ -33,6 +33,14 @@ Example plugin-definition/configuration:
            <outputdirectory>visualee</outputdirectory>
            <graphs>
               <graph>
+                 <name>default</name>
+                 <distance>200</distance>
+                 <linkdistance>120</linkdistance>
+                 <gravity>20</gravity>
+                 <graphsize>800</graphsize>
+                 <fontsize>90</fontsize>
+              </graph>
+              <graph>
                  <name>graphInjectClasses</name>
                  <distance>200</distance>
                  <linkdistance>120</linkdistance>
@@ -45,14 +53,6 @@ Example plugin-definition/configuration:
                  <distance>300</distance>
                  <gravity>30</gravity>
                  <graphsize>900</graphsize>
-              </graph>
-              <graph>
-                 <name>default</name>
-                 <distance>200</distance>
-                 <linkdistance>120</linkdistance>
-                 <gravity>20</gravity>
-                 <graphsize>800</graphsize>
-                 <fontsize>90</fontsize>
               </graph>
            </graphs>
         </configuration>
@@ -76,6 +76,7 @@ It's possible to configure the graphs individually. The attributes are:
 - fontsize (in percent) 
 
 The graph-name is the name of the generated files.
+- default => It's possible to set a default-configuration
 - graphOnlyCDIJPA 
 - graphAllClasses 
 - graphEventObserverClasses 
@@ -87,7 +88,6 @@ The graph-name is the name of the generated files.
 - graphInjectInstanceProducesClasses 
 - graphResourcesClasses 
 - graphJPAClasses 
-- default => It's possible to set a default-configuration
 
 ### How to use visualee
 After including visualee in your pom, simply build your project. 
