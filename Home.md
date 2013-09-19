@@ -17,18 +17,18 @@ There are two ways:
 ```xml
       <pluginRepositories>
         <pluginRepository>
-          <id>strullerbaumann-ftp</id>
+          <id>de.struller-baumann</id>
           <name>Visualee Repository</name>
-          <url>http://www.struller-baumann.de/maven2</url>
+          <url>https://oss.sonatype.org/content/groups/public/</url>
         </pluginRepository>
       </pluginRepositories>
 ```
 Example plugin-definition/configuration:
 ```xml
       <plugin>
-        <groupId>de.strullerbaumann</groupId>
+        <groupId>de.struller-baumann</groupId>
         <artifactId>visualee</artifactId>
-        <version>0.15</version>
+        <version>0.19-SNAPSHOT</version>
         <configuration>
            <outputdirectory>visualee</outputdirectory>
            <graphs>
