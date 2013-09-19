@@ -125,9 +125,11 @@ In the log should be something like:
 ```
 Open the generated index.html in your browser and select one of the generated graphs. Open the generated index.html in your browser and select one of the generated graphs. In the index.html is a quick help (click to open it) about using the GUI.
 
-**IMPORTANT**: Maybe ensure that the browser could open local files (e.g. for chrome „google-chrome %U –allow-file-access-from-files“).
-
 It is recommended to use the google chrome browser, due to it's javascript performance and HTML5-capabilities. It's only tested with chrome version 28.0.1500.71 and firefox version 22.
+
+### FAQ
+##There are no classes displayed
+Ensure that the browser could open local files (e.g. for chrome „google-chrome %U –allow-file-access-from-files“). Or serve the visualee-folder via http (e.g. python -m SimpleHTTPServer).
 
 ### Questions, comments, ideas?
 Don't hesitate to contact me: <mailto:visualee@struller-baumann.de>
