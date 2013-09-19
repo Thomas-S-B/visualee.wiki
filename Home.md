@@ -40,7 +40,9 @@ There are two ways:
                   </goals>
                </execution>
             </executions>
-         </plugin>```
+         </plugin>
+```
+
 The visualization will be generated in a project outputdirectory called "visualee".
 
 It's possible to configure the graphs individually. The attributes are:
