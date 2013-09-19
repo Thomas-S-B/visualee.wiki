@@ -53,7 +53,7 @@ It's possible to configure the graphs individually. The attributes are:
 - fontsize (in percent) 
 
 The graph-name is the name of the generated files.
-- default => It's possible to set a default-configuration
+- default => the default-configuration for all graphs
 - graphOnlyCDIJPA 
 - graphAllClasses 
 - graphEventObserverClasses 
