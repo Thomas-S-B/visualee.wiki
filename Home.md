@@ -13,16 +13,57 @@ There are two ways:
 
 1. Own build - Simply clone this project and build it.
 
-2. Using repository - You can use a ready to use visualee-plugin. Add this to your pom:
+2. visualee is also available on maven central. Add this to your pom:
 ```xml
-      <pluginRepositories>
-        <pluginRepository>
-          <id>de.struller-baumann</id>
-          <name>Visualee Repository</name>
-          <url>https://oss.sonatype.org/content/groups/public/</url>
-        </pluginRepository>
-      </pluginRepositories>
-```
+         <plugin>
+            <groupId>de.struller-baumann</groupId>
+            <artifactId>visualee</artifactId>
+            <version>0.18</version>
+            <configuration>
+               <outputdirectory>visualee</outputdirectory>
+               <graphs>
+                  <graph>
+                     <name>default</name>
+                     <distance>200</distance>
+                     <linkdistance>160</linkdistance>
+                     <gravity>20</gravity>
+                     <graphsize>800</graphsize>
+                     <fontsize>90</fontsize>
+                  </graph>
+               </graphs>
+            </configuration>
+            <executions>
+               <execution>
+                  <phase>process-resources</phase>
+                  <goals>
+                     <goal>visualize</goal>
+                  </goals>
+               </execution>
+            </executions>
+         </plugin>```
+The visualization will be generated in a project outputdirectory called "visualee".
+
+It's possible to configure the graphs individually. The attributes are:
+- distance 
+- linkdistance 
+- gravity 
+- graphsize 
+- fontsize (in percent) 
+
+The graph-name is the name of the generated files.
+- default => It's possible to set a default-configuration
+- graphOnlyCDIJPA 
+- graphAllClasses 
+- graphEventObserverClasses 
+- graphEJBClasses 
+- graphInstanceClasses 
+- graphInjectClasses 
+- graphProducesClasses 
+- graphInstanceProducesClasses 
+- graphInjectInstanceProducesClasses 
+- graphResourcesClasses 
+- graphJPAClasses 
+
 Example plugin-definition/configuration:
 ```xml
       <plugin>
@@ -66,28 +107,6 @@ Example plugin-definition/configuration:
         </executions>
      </plugin>
 ```
-The visualization will be generated in a project outputdirectory called "visualee".
-
-It's possible to configure the graphs individually. The attributes are:
-- distance 
-- linkdistance 
-- gravity 
-- graphsize 
-- fontsize (in percent) 
-
-The graph-name is the name of the generated files.
-- default => It's possible to set a default-configuration
-- graphOnlyCDIJPA 
-- graphAllClasses 
-- graphEventObserverClasses 
-- graphEJBClasses 
-- graphInstanceClasses 
-- graphInjectClasses 
-- graphProducesClasses 
-- graphInstanceProducesClasses 
-- graphInjectInstanceProducesClasses 
-- graphResourcesClasses 
-- graphJPAClasses 
 
 ### How to use visualee
 After including visualee in your pom, simply build your project. 
