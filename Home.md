@@ -65,6 +65,7 @@ It is recommended to use the google chrome browser, due to it's javascript perfo
 #### There are no classes displayed
 Ensure that the browser could open local files (e.g. for chrome „google-chrome %U –allow-file-access-from-files“). Or serve the visualee-folder via http (e.g. python -m SimpleHTTPServer).
 
+
 #### How to configure the graphs
 It's possible to configure the graphs individually. The attributes are:
 - distance 
