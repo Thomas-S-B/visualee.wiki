@@ -43,10 +43,9 @@ There are two ways:
          </plugin>
 ```
 
-The visualization will be generated in a project outputdirectory called "visualee".
-
 ### How to use visualee
 After including visualee in your pom, simply build your project. 
+The visualization will be generated in a project outputdirectory called "visualee".
 In the log should be something like:
 ```xml
 [visualee:visualize]
