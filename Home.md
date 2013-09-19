@@ -45,6 +45,28 @@ There are two ways:
 
 The visualization will be generated in a project outputdirectory called "visualee".
 
+### How to use visualee
+After including visualee in your pom, simply build your project. 
+In the log should be something like:
+```xml
+[visualee:visualize]
+#######################################################
+### VisualEE-Plugin
+### Analyzing sourcefolder: /[your project path]
+### Generating graphs
+### Done, visualization can be found in
+### /[your project path]/visualee/index.html
+#######################################################
+```
+Open the generated index.html in your browser and select one of the generated graphs. Open the generated index.html in your browser and select one of the generated graphs. In the index.html is a quick help (click to open it) about using the GUI.
+
+It is recommended to use the google chrome browser, due to it's javascript performance and HTML5-capabilities. It's only tested with chrome version 28.0.1500.71 and firefox version 22.
+
+### FAQ
+#### There are no classes displayed
+Ensure that the browser could open local files (e.g. for chrome „google-chrome %U –allow-file-access-from-files“). Or serve the visualee-folder via http (e.g. python -m SimpleHTTPServer).
+
+#### How to configure the graphs
 It's possible to configure the graphs individually. The attributes are:
 - distance 
 - linkdistance 
@@ -109,27 +131,6 @@ Example plugin-definition/configuration:
         </executions>
      </plugin>
 ```
-
-### How to use visualee
-After including visualee in your pom, simply build your project. 
-In the log should be something like:
-```xml
-[visualee:visualize]
-#######################################################
-### VisualEE-Plugin
-### Analyzing sourcefolder: /[your project path]
-### Generating graphs
-### Done, visualization can be found in
-### /[your project path]/visualee/index.html
-#######################################################
-```
-Open the generated index.html in your browser and select one of the generated graphs. Open the generated index.html in your browser and select one of the generated graphs. In the index.html is a quick help (click to open it) about using the GUI.
-
-It is recommended to use the google chrome browser, due to it's javascript performance and HTML5-capabilities. It's only tested with chrome version 28.0.1500.71 and firefox version 22.
-
-### FAQ
-#### There are no classes displayed
-Ensure that the browser could open local files (e.g. for chrome „google-chrome %U –allow-file-access-from-files“). Or serve the visualee-folder via http (e.g. python -m SimpleHTTPServer).
 
 ### Questions, comments, ideas?
 Don't hesitate to contact me: <mailto:visualee@struller-baumann.de>
