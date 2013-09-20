@@ -18,19 +18,9 @@ There are two ways:
          <plugin>
             <groupId>de.struller-baumann</groupId>
             <artifactId>visualee</artifactId>
-            <version>0.18</version>
+            <version>0.19</version>
             <configuration>
                <outputdirectory>visualee</outputdirectory>
-               <graphs>
-                  <graph>
-                     <name>default</name>
-                     <distance>200</distance>
-                     <linkdistance>160</linkdistance>
-                     <gravity>20</gravity>
-                     <graphsize>800</graphsize>
-                     <fontsize>90</fontsize>
-                  </graph>
-               </graphs>
             </configuration>
             <executions>
                <execution>
