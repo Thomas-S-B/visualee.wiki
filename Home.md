@@ -8,6 +8,8 @@ Welcome to the visualee wiki.
 
 [FAQ](../visualee/wiki#faq)
 
+[Questions, comments, ideas?](../visualee/wiki#questions-comments-ideas)
+
 ### What is visualee?
 Visualee is a maven plugin to visualize the cdi- and jpa-dependencies of a java ee project.
 It addresses questions like:
