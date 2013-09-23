@@ -94,7 +94,7 @@ Example plugin-definition/configuration:
       <plugin>
         <groupId>de.struller-baumann</groupId>
         <artifactId>visualee</artifactId>
-        <version>0.19-SNAPSHOT</version>
+        <version>0.19</version>
         <configuration>
            <outputdirectory>visualee</outputdirectory>
            <graphs>
