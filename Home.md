@@ -19,7 +19,7 @@ It addresses questions like:
 - Who is producing classes and where are they injected?
 - Which resources are injected?
 
-There is an example graph of the opensource project lightfish available: <a href="http://www.struller-baumann.de/visualee/" target="_blank">example</a>
+There is an <a href="http://www.struller-baumann.de/visualee/" target="_blank">example</a> graph of the opensource project lightfish available.
 
 ### How to include visualee in your mavenproject
 There are two ways:
