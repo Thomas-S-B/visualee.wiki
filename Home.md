@@ -29,7 +29,7 @@ There are two ways:
          <plugin>
             <groupId>de.struller-baumann</groupId>
             <artifactId>visualee</artifactId>
-            <version>0.19</version>
+            <version>0.22</version>
             <configuration>
                <outputdirectory>visualee</outputdirectory>
             </configuration>
@@ -85,7 +85,9 @@ The graph-name is the name of the generated files.
 - graphInjectClasses 
 - graphProducesClasses 
 - graphInstanceProducesClasses 
-- graphInjectInstanceProducesClasses 
+- graphConnectedInjectProducesClasses
+- graphConnectedInjectInstanceProducesClasses
+- graphConnectedInstanceProducesClasses
 - graphResourcesClasses 
 - graphJPAClasses 
 
@@ -94,7 +96,7 @@ Example plugin-definition/configuration:
       <plugin>
         <groupId>de.struller-baumann</groupId>
         <artifactId>visualee</artifactId>
-        <version>0.19</version>
+        <version>0.22</version>
         <configuration>
            <outputdirectory>visualee</outputdirectory>
            <graphs>
