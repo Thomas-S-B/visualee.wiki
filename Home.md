@@ -31,7 +31,7 @@ There are two ways:
          <plugin>
             <groupId>de.struller-baumann</groupId>
             <artifactId>visualee</artifactId>
-            <version>0.22</version>
+            <version>0.23</version>
             <configuration>
                <outputdirectory>visualee</outputdirectory>
             </configuration>
@@ -74,7 +74,8 @@ It's possible to configure the graphs individually. The attributes are:
 - distance 
 - linkdistance 
 - gravity 
-- graphsize 
+- graphwidth
+- graphheight 
 - fontsize (in percent) 
 
 The graph-name is the name of the generated files.
@@ -107,7 +108,8 @@ Example plugin-definition/configuration:
                  <distance>200</distance>
                  <linkdistance>120</linkdistance>
                  <gravity>20</gravity>
-                 <graphsize>800</graphsize>
+                 <graphwidth>800</graphwidth>
+                 <graphheight>500</graphheight>
                  <fontsize>90</fontsize>
               </graph>
               <graph>
@@ -115,14 +117,13 @@ Example plugin-definition/configuration:
                  <distance>200</distance>
                  <linkdistance>120</linkdistance>
                  <gravity>20</gravity>
-                 <graphsize>800</graphsize>
+                 <graphwidth>1200</graphwidth>
                  <fontsize>110</fontsize>
               </graph>
               <graph>
                  <name>graphEJBClasses</name>
                  <distance>300</distance>
                  <gravity>30</gravity>
-                 <graphsize>900</graphsize>
               </graph>
            </graphs>
         </configuration>
