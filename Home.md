@@ -22,11 +22,8 @@ It addresses questions like:
 There is an <a href="http://www.struller-baumann.de/visualee/" target="_blank">example</a> graph of the opensource project lightfish available.
 
 ### How to include visualee in your mavenproject
-There are two ways:
 
-1. Own build - Simply clone this project and build it.
-
-2. visualee is also available on maven central. Add this to your pom:
+visualee is available on maven central. Add this to your pom:
 ```xml
          <plugin>
             <groupId>de.struller-baumann</groupId>
