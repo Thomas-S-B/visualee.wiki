@@ -57,9 +57,9 @@ In the log should be something like:
 ### /[your project path]/visualee/index.html
 #######################################################
 ```
-Open the generated index.html in your browser and select one of the generated graphs. Open the generated index.html in your browser and select one of the generated graphs. In the index.html is a quick help (click to open it) about using the GUI.
+Open the generated index.html in your browser and select one of the generated graphs. In the index.html is a quick help (click to open it) about using the GUI.
 
-It is recommended to use the google chrome browser, due to it's javascript performance and HTML5-capabilities. It's only tested with chrome version 28.0.1500.71 and firefox version 22.
+It is recommended to use the google chrome browser, due to it's javascript performance and HTML5-capabilities. It's only tested with chrome version >= 28.0.1500.71 and firefox version >= 22.
 
 ### FAQ
 #### There are no classes displayed
