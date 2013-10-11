@@ -1,5 +1,5 @@
 Welcome to the visualee wiki.
-
+![visualee](http://struller-baumann.de/visualee.jpg)
 [What is visualee?](../visualee/wiki#what-is-visualee)
 
 [How to include visualee in your mavenproject](../visualee/wiki#how-to-include-visualee-in-your-mavenproject)
