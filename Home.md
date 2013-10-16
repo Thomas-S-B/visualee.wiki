@@ -69,7 +69,6 @@ Ensure that the browser could open local files (e.g. for chrome „google-chrome
 #### How to configure the graphs
 It's possible to configure the graphs individually. The attributes are:
 - distance 
-- linkdistance 
 - gravity 
 - graphwidth
 - graphheight 
@@ -102,8 +101,7 @@ Example plugin-definition/configuration:
            <graphs>
               <graph>
                  <name>default</name>
-                 <distance>200</distance>
-                 <linkdistance>120</linkdistance>
+                 <distance>180</distance>
                  <gravity>20</gravity>
                  <graphwidth>800</graphwidth>
                  <graphheight>500</graphheight>
@@ -112,7 +110,6 @@ Example plugin-definition/configuration:
               <graph>
                  <name>graphInjectClasses</name>
                  <distance>200</distance>
-                 <linkdistance>120</linkdistance>
                  <gravity>20</gravity>
                  <graphwidth>1200</graphwidth>
                  <fontsize>110</fontsize>
