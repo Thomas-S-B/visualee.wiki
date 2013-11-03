@@ -20,7 +20,7 @@ It addresses questions like:
 - Which resources are injected?
 - ...
 
-There is an **<a href="http://www.struller-baumann.de/visualee/" target="_blank">example</a> graph** of the opensource project lightfish available.
+There is an **<a href="http://www.struller-baumann.de/visualee/" target="_blank">example</a> graph** of the opensource project <a href="https://github.com/AdamBien/lightfish" target="_blank">lightfish</a> available.
 
 ### How to include visualee in your mavenproject
 
