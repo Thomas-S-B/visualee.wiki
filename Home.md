@@ -29,7 +29,7 @@ visualee is available on maven central. Add this to your pom:
          <plugin>
             <groupId>de.struller-baumann</groupId>
             <artifactId>visualee</artifactId>
-            <version>0.25</version>
+            <version>0.26</version>
             <configuration>
                <outputdirectory>visualee</outputdirectory>
             </configuration>
@@ -96,7 +96,7 @@ Example plugin-definition/configuration:
       <plugin>
         <groupId>de.struller-baumann</groupId>
         <artifactId>visualee</artifactId>
-        <version>0.25</version>
+        <version>0.26</version>
         <configuration>
            <outputdirectory>visualee</outputdirectory>
            <graphs>
