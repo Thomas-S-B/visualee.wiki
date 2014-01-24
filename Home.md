@@ -2,7 +2,8 @@ Welcome to the visualee wiki.
 
 [What is visualee?](../visualee/wiki#what-is-visualee)
 
-https://github.com/Thomas-S-B/visualee/wiki#wiki-what-is-visualee
+
+[What is visualee?](https://github.com/Thomas-S-B/visualee/wiki#wiki-what-is-visualee)
 
 [How to include visualee in your mavenproject](../visualee/wiki#how-to-include-visualee-in-your-mavenproject)
 
