@@ -1,17 +1,14 @@
 Welcome to the visualee wiki.
 
-[What is visualee?](../visualee/wiki#what-is-visualee)
-
-
 [What is visualee?](https://github.com/Thomas-S-B/visualee/wiki#wiki-what-is-visualee)
 
-[How to include visualee in your mavenproject](../visualee/wiki#how-to-include-visualee-in-your-mavenproject)
+[How to include visualee in your mavenproject](https://github.com/Thomas-S-B/visualee/wiki#how-to-include-visualee-in-your-mavenproject)
 
-[How to use visualee](../visualee/wiki#how-to-use-visualee)
+[How to use visualee](https://github.com/Thomas-S-B/visualee/wiki#how-to-use-visualee)
 
-[FAQ](../visualee/wiki#faq)
+[FAQ](https://github.com/Thomas-S-B/visualee/wiki#faq)
 
-[Questions, comments, ideas?](../visualee/wiki#questions-comments-ideas)
+[Questions, comments, ideas?](https://github.com/Thomas-S-B/visualee/wiki#questions-comments-ideas)
 
 ### What is visualee?
 Visualee is a maven plugin to visualize the cdi- and jpa-dependencies of a java ee project.
