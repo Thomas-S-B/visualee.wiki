@@ -1,6 +1,7 @@
 Welcome to the visualee wiki.
 
-**[Quickstart - visualee for the impatient.](https://www.youtube.com/watch?v=pnz65guh0vQ)**
+**[Quickstart - visualee for the impatient - A video about visualee from Adam Bien.](https://www.youtube.com/watch?v=pnz65guh0vQ)**
+
 
 
 ### What is visualee?
