@@ -1,8 +1,9 @@
 Welcome to the visualee wiki.
 
-**[Quickstart - visualee for the impatient - A video about visualee from Adam Bien.](https://www.youtube.com/watch?v=pnz65guh0vQ)**
+### Quickstart - visualee for the impatient 
+**[A video about visualee from Adam Bien.](https://www.youtube.com/watch?v=pnz65guh0vQ)**
 
-There is an **<a href="http://www.struller-baumann.de/visualee/" target="_blank">example</a>** graph of the opensource project <a href="https://github.com/AdamBien/lightfish" target="_blank">lightfish</a> available.
+An **<a href="http://www.struller-baumann.de/visualee/" target="_blank">example</a>** graph of the opensource project <a href="https://github.com/AdamBien/lightfish" target="_blank">lightfish</a>.
 
 
 ### What is visualee?
