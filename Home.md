@@ -136,5 +136,12 @@ Example plugin-definition/configuration:
      </plugin>
 ```
 
+#### Configure encoding (since 0.27-SNAPSHOT available, actual not on mavencentral)
+```xml
+     <configuration>
+          <encoding>UTF-16</encoding> <!-- optional, default encoding is UTF-8 -->
+     </configuration>
+```
+
 ### Questions, comments, ideas?
 Don't hesitate to contact me: <mailto:visualee@struller-baumann.de>
