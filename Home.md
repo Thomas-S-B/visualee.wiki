@@ -136,7 +136,7 @@ Example plugin-definition/configuration:
      </plugin>
 ```
 
-#### Configure encoding (since 0.27-SNAPSHOT available, actual not on mavencentral)
+#### Configure encoding (since 0.27-SNAPSHOT available)
 ```xml
      ...
      <configuration>
