@@ -1,6 +1,6 @@
 Welcome to the visualee wiki.
 
-[Quickstart - visualee for the impatient.](https://www.youtube.com/watch?v=pnz65guh0vQ)
+**[Quickstart - visualee for the impatient.](https://www.youtube.com/watch?v=pnz65guh0vQ)**
 
 [What is visualee?](https://github.com/Thomas-S-B/visualee/wiki#wiki-what-is-visualee)
 
