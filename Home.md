@@ -5,6 +5,8 @@ Welcome to the visualee wiki.
 
 An **<a href="http://www.struller-baumann.de/visualee/" target="_blank">example</a>** graph of the opensource project <a href="https://github.com/AdamBien/lightfish" target="_blank">lightfish</a>.
 
+***
+
 
 ### What is visualee?
 Visualee is a maven plugin to visualize the cdi- and jpa-dependencies of a java ee project.
