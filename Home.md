@@ -138,9 +138,13 @@ Example plugin-definition/configuration:
 
 #### Configure encoding (since 0.27-SNAPSHOT available, actual not on mavencentral)
 ```xml
+     ...
      <configuration>
+          ...
           <encoding>UTF-16</encoding> <!-- optional, default encoding is UTF-8 -->
+          ...
      </configuration>
+     ...
 ```
 
 ### Questions, comments, ideas?
