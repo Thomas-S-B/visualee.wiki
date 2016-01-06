@@ -7,7 +7,6 @@ An **<a href="http://www.struller-baumann.de/visualee/" target="_blank">example<
 
 ***
 
-
 ### What is visualee?
 Visualee is a maven plugin to visualize the cdi- and jpa-dependencies of a java ee project.
 
@@ -19,6 +18,7 @@ It addresses questions like:
 - Which resources are injected?
 - ...
 
+***
 
 ### How to include visualee in your mavenproject
 
@@ -42,6 +42,8 @@ visualee is available on maven central. Add this to your pom:
          </plugin>
 ```
 
+***
+
 ### How to use visualee
 After including visualee in your pom, simply build your project. 
 The visualization will be generated in a project outputdirectory called "visualee".
@@ -60,10 +62,13 @@ Open the generated index.html in your browser and select one of the generated gr
 
 It is recommended to use the google chrome browser, due to it's javascript performance and HTML5-capabilities. It's only tested with chrome version >= 28.0.1500.71 and firefox version >= 22.
 
+***
+
 ### FAQ
 #### There are no classes displayed
 Ensure that the browser could open local files (e.g. for chrome „google-chrome %U –allow-file-access-from-files“). Or serve the visualee-folder via http (e.g. python -m SimpleHTTPServer).
 
+***
 
 #### How to configure the graphs
 It's possible to configure the graphs individually. The attributes are:
@@ -131,6 +136,8 @@ Example plugin-definition/configuration:
      </plugin>
 ```
 
+***
+
 #### Configure encoding (since 0.27-SNAPSHOT available)
 ```xml
      ...
@@ -141,6 +148,8 @@ Example plugin-definition/configuration:
      </configuration>
      ...
 ```
+
+***
 
 ### Questions, comments, ideas?
 Don't hesitate to contact me: <mailto:visualee@struller-baumann.de>
