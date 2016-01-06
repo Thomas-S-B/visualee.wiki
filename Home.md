@@ -7,8 +7,6 @@ Welcome to the visualee wiki.
 ### What is visualee?
 Visualee is a maven plugin to visualize the cdi- and jpa-dependencies of a java ee project.
 
-[A video about visualee from Adam Bien.](https://www.youtube.com/watch?v=pnz65guh0vQ)
-
 It addresses questions like:
 - How could i get an overview of a java ee project?
 - Who fires events and who is observing it?
