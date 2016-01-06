@@ -1,3 +1,6 @@
+
+[Quickstart - visualee for the impatient](https://github.com/Thomas-S-B/visualee/wiki#wiki-Quickstart-visualee-for-the-impatient)
+
 [What is visualee?](https://github.com/Thomas-S-B/visualee/wiki#wiki-what-is-visualee)
 
 [How to include visualee in your mavenproject](https://github.com/Thomas-S-B/visualee/wiki#wiki-how-to-include-visualee-in-your-mavenproject)
