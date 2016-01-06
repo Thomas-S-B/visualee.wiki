@@ -148,6 +148,7 @@ Example plugin-definition/configuration:
      ...
 ```
 
+***
 
 ### Questions, comments, ideas?
 Don't hesitate to contact me: <mailto:visualee@struller-baumann.de>
