@@ -27,7 +27,7 @@ visualee is available on maven central. Add this to your pom:
          <plugin>
             <groupId>de.struller-baumann</groupId>
             <artifactId>visualee</artifactId>
-            <version>0.26</version>
+            <version>0.27-SNAPSHOT</version>
             <configuration>
                <outputdirectory>visualee</outputdirectory>
             </configuration>
