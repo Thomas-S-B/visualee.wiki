@@ -8,7 +8,6 @@
 [How to use visualee](https://github.com/Thomas-S-B/visualee/wiki#wiki-how-to-use-visualee)
 
 [FAQ](https://github.com/Thomas-S-B/visualee/wiki#wiki-faq)
-
 - [There are no classes displayed](https://github.com/Thomas-S-B/visualee/wiki#there-are-no-classes-displayed)
 - [How to configure graphs](https://github.com/Thomas-S-B/visualee/wiki#how-to-configure-the-graphs)
 - [Configure encoding](https://github.com/Thomas-S-B/visualee/wiki#configure-encoding-since-027-snapshot-available)
