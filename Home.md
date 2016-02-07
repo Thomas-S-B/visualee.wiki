@@ -148,6 +148,43 @@ Example plugin-definition/configuration:
      ...
 ```
 
+
+
+
+#### Filter sources (since 0.27-SNAPSHOT available)
+It' possible to filter classes, which should not or only examined.
+Example: You don't want to have the testclasses of your project in the graph.
+
+```xml
+     ...
+     <configuration>
+          ...
+          <filters>
+                  <!-- Example class filter, filters by classname -->
+                  <filter>
+                     <type>class</type>
+                     <filterToken>Logger</filterToken>
+                     <exclude>false</exclude>   <!-- exclude is optional, default is true -->
+                  </filter>
+
+                  <!-- Example package filter, filters by packagename -->
+                  <filter>
+                     <type>package</type>
+                     <filterToken>test</filterToken>
+                  </filter>
+
+                  <!-- Example source filter, filters by sourcecode -->
+                  <filter>
+                     <type>source</type>
+                     <filterToken>return null;</filterToken>
+                  </filter>
+
+          </filters>
+          ...
+     </configuration>
+     ...
+```
+
 ***
 
 ### Questions, comments, ideas?
