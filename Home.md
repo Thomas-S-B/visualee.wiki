@@ -152,12 +152,9 @@ Example plugin-definition/configuration:
 
 
 #### Filter sources (since 0.27-SNAPSHOT available)
-It' possible to filter classes by classname, packagename or sourcecode.
-
-The filterToken is not casesensitive.
-
-Example: You don't want to have the testclasses of your project in the graph.
-
+It' possible to filter classes by classname, packagename or sourcecode. 
+The filterToken is not casesensitive. 
+Example: You don't want to have the testclasses of your project in the graph. 
 
 ```xml
      ...
