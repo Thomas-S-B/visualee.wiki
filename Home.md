@@ -98,7 +98,7 @@ Example plugin-definition/configuration:
       <plugin>
         <groupId>de.struller-baumann</groupId>
         <artifactId>visualee</artifactId>
-        <version>0.26</version>
+        <version>0.27-SNAPSHOT</version>
         <configuration>
            <outputdirectory>visualee</outputdirectory>
            <graphs>
@@ -152,8 +152,12 @@ Example plugin-definition/configuration:
 
 
 #### Filter sources (since 0.27-SNAPSHOT available)
-It' possible to filter classes, which should not or only examined.
+It' possible to filter classes by classname, packagename or sourcecode.
+
+The filterToken is not casesensitive.
+
 Example: You don't want to have the testclasses of your project in the graph.
+
 
 ```xml
      ...
