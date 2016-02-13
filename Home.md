@@ -41,6 +41,15 @@ visualee is available on maven central. Add this to your pom:
             </executions>
          </plugin>
 ```
+To use SNAPSHOT-Versions you must also include this into your POM:
+```xml
+   <pluginRepositories>
+      <pluginRepository>
+         <id>sonatype.snapshots</id>
+         <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
+      </pluginRepository>
+   </pluginRepositories>
+```
 
 ***
 
