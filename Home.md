@@ -75,7 +75,7 @@ It's recommended to use the google chrome browser, due to it's javascript perfor
 
 ### FAQ
 #### There are no classes displayed
-Ensure that the browser could open local files (e.g. for chrome „google-chrome %U –allow-file-access-from-files“). Or serve the visualee-folder via http (e.g. python -m SimpleHTTPServer).
+Ensure that the browser could open local files (e.g. for chrome „google-chrome %U –allow-file-access-from-files“). Or serve the visualee-folder via http (e.g. python -m SimpleHTTPServer or since Python3+ python -m http.server 8000).
 
 
 #### How to configure the graphs
