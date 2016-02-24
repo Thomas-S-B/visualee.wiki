@@ -79,7 +79,7 @@ Ensure that the browser could open local files (e.g. for chrome „google-chrome
 
 
 #### How to configure the graphs
-It's possible to configure the graphs individually. The attributes are:
+It is possible to configure the graphs individually. The attributes are:
 - distance 
 - gravity 
 - graphwidth
